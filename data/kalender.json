@@ -1,0 +1,1195 @@
+[
+  {
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "page": 1,
+    "kind": "BL",
+    "title": "Kunjungan Pertama BL",
+    "group": "Triwulan I",
+    "steps": [
+      "Petugas Pendataan Lapangan (PPL) menjelaskan hal-hal yang berhubungan dengan SPKRT 2027 (tujuan SPKRT 2027, kewajiban responden, dll).",
+      "PPL memberikan leaflet kepada rumah tangga.",
+      "Menyerahkan kuesioner VPKRT27-BL dan VPKRT27-BLp kepada rumah tangga terpilih serta menjelaskan cara pengisiannya."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "page": 1,
+    "kind": "BL",
+    "title": "Kunjungan Kedua BL",
+    "group": "Triwulan I",
+    "steps": [
+      "PPL memeriksa kebenaran dan kelengkapan isian kuesioner VPKRT27-BL dan VPKRT27-BLp.",
+      "Memastikan isian kuesioner VPKRT27-BL dan VPKRT27-BLp tidak ada yang terlewat dan menjelaskan kembali jika masih ada isian yang salah.",
+      "Petugas Pemeriksaan Lapangan (PML) mendampingi PPL dan melakukan pengawasan pendataan lapangan."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-02-01",
+    "end": "2027-02-01",
+    "page": 1,
+    "kind": "BL",
+    "title": "Kunjungan Ketiga BL",
+    "group": "Triwulan I",
+    "steps": [
+      "PPL mengambil dan memeriksa kuesioner VPKRT27-BL dan VPKRT27-BLp yang sudah terisi.",
+      "Menyerahkan kuesioner VPKRT27-BL dan VPKRT27-BLp yang baru untuk pengisian bulan berikutnya.",
+      "PPL menyalin isian dari kuesioner VPKRT27-BLp yang terisi ke kuesioner VPKRT27-BL.",
+      "PML melakukan pemeriksaan dokumen VPKRT27-BL dan VPKRT27-BLp serta memberikan kode komoditas."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-02-08",
+    "end": "2027-02-21",
+    "page": 1,
+    "kind": "sampel",
+    "title": "Pemutakhiran Daftar Sampel Rumah Tangga",
+    "group": "Triwulan II · Minggu II-III",
+    "steps": [],
+    "note": ""
+  },
+  {
+    "start": "2027-02-15",
+    "end": "2027-02-15",
+    "page": 1,
+    "kind": "BL",
+    "title": "Kunjungan Keempat BL",
+    "group": "Triwulan I",
+    "steps": [
+      "PPL memeriksa kebenaran dan kelengkapan isian kuesioner VPKRT27-BL dan VPKRT27-BLp.",
+      "Memastikan isian kuesioner VPKRT27-BL dan VPKRT27-BLp tidak ada yang terlewat dan menjelaskan kembali jika masih ada isian yang salah."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-02-16",
+    "end": "2027-02-19",
+    "page": 1,
+    "kind": "kecil",
+    "title": "Pertemuan tim kecil",
+    "group": "PML dan PPL",
+    "steps": [
+      "Pertemuan tim kecil adalah pertemuan PML dengan para PPL untuk briefing pelaksanaan dan dapat dilakukan secara fleksibel."
+    ],
+    "note": "Tidak perlu masuk timeline dashboard."
+  },
+  {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "page": 1,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu I · RT 1 dan 2",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "page": 1,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu I · RT 1 dan 2",
+    "steps": [
+      "Menanyakan konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3 (Senin, Selasa, Rabu).",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-03-01",
+    "end": "2027-03-01",
+    "page": 2,
+    "kind": "BL",
+    "title": "Kunjungan Kelima BL",
+    "group": "Triwulan I",
+    "steps": [
+      "PPL mengambil dan memeriksa kuesioner VPKRT27-BL dan VPKRT27-BLp yang sudah terisi.",
+      "Menyerahkan kuesioner VPKRT27-BL dan VPKRT27-BLp yang baru untuk pengisian bulan berikutnya."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-03-01",
+    "end": "2027-03-02",
+    "page": 2,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu I · RT 1 dan 2",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan)."
+    ],
+    "note": "Kunjungan VPKRT27-HR dapat dilakukan secara fleksibel di tanggal 1-2 karena bersamaan dengan kunjungan VPKRT27-BL."
+  },
+  {
+    "start": "2027-03-03",
+    "end": "2027-03-05",
+    "page": 2,
+    "kind": "besar",
+    "title": "Pertemuan tim besar",
+    "group": "PJK SPKRT Kabupaten/Kota, PML, dan PPL",
+    "steps": [
+      "Pertemuan tim besar adalah pertemuan PJK SPKRT Kabupaten/Kota dengan PML dan PPL untuk briefing pelaksanaan serta evaluasi dan dapat dilakukan secara fleksibel."
+    ],
+    "note": "Tidak perlu masuk timeline dashboard."
+  },
+  {
+    "start": "2027-03-14",
+    "end": "2027-03-14",
+    "page": 2,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu II · RT 3 dan 4",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-03-18",
+    "end": "2027-03-18",
+    "page": 2,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu II · RT 3 dan 4",
+    "steps": [
+      "Menanyakan konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3 (Senin, Selasa, Rabu).",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-03-21",
+    "end": "2027-03-21",
+    "page": 2,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu III · RT 5, 6, dan 7",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-03-22",
+    "end": "2027-03-22",
+    "page": 2,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu II · RT 3 dan 4",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-03-25",
+    "end": "2027-03-25",
+    "page": 3,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu III · RT 5, 6, dan 7",
+    "steps": [
+      "Menanyakan konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3 (Senin, Selasa, Rabu).",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-03-28",
+    "end": "2027-03-28",
+    "page": 3,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu IV · RT 8, 9, dan 10",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-03-29",
+    "end": "2027-03-29",
+    "page": 3,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu III · RT 5, 6, dan 7",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-03-31",
+    "end": "2027-03-31",
+    "page": 3,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu IV · RT 8, 9, dan 10",
+    "steps": [
+      "Menanyakan konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3 (Senin, Selasa, Rabu).",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": "Kunjungan kedua tidak dilakukan di hari Kamis agar tidak bersamaan dengan kunjungan VPKRT27-BL."
+  },
+  {
+    "start": "2027-04-01",
+    "end": "2027-04-01",
+    "page": 1,
+    "kind": "BL",
+    "title": "Kunjungan Pertama BL",
+    "group": "Triwulan II",
+    "steps": [
+      "PPL menerangkan hal-hal yang berhubungan dengan SPKRT 2027 (tujuan SPKRT 2027, kewajiban responden, dll).",
+      "PPL memberikan leaflet kepada rumah tangga.",
+      "Menyerahkan kuesioner VPKRT27-BL dan VPKRT27-BLp kepada rumah tangga terpilih serta menjelaskan cara pengisiannya."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-04-01",
+    "end": "2027-04-02",
+    "page": 1,
+    "kind": "BL",
+    "title": "Kunjungan Keenam BL",
+    "group": "Triwulan I",
+    "steps": [
+      "PPL mengambil dan memeriksa kuesioner VPKRT27-BL dan VPKRT27-BLp yang sudah terisi.",
+      "Wawancara untuk Blok VI VPKRT27-S (Blok Pendapatan/Penerimaan).",
+      "Memberikan suvenir kepada rumah tangga terpilih."
+    ],
+    "note": "Kunjungan untuk mengambil dokumen yang terisi dapat dilakukan secara fleksibel di tanggal 1-2 karena tanggal 1 bersamaan dengan kunjungan pertama VPKRT27-BL triwulan kedua."
+  },
+  {
+    "start": "2027-04-05",
+    "end": "2027-04-05",
+    "page": 1,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu IV · RT 8, 9, dan 10",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-04-15",
+    "end": "2027-04-15",
+    "page": 1,
+    "kind": "BL",
+    "title": "Kunjungan Kedua BL",
+    "group": "Triwulan II",
+    "steps": [
+      "PPL memeriksa kebenaran dan kelengkapan isian kuesioner VPKRT27-BL dan VPKRT27-BLp.",
+      "Memastikan isian kuesioner VPKRT27-BL dan VPKRT27-BLp tidak ada yang terlewat dan menjelaskan kembali jika masih ada isian yang salah.",
+      "PML mendampingi PPL dan melakukan pengawasan pendataan lapangan."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-05-01",
+    "end": "2027-05-01",
+    "page": 1,
+    "kind": "BL",
+    "title": "Kunjungan Ketiga BL",
+    "group": "Triwulan II",
+    "steps": [
+      "PPL mengambil dan memeriksa kuesioner VPKRT27-BL dan VPKRT27-BLp yang sudah terisi.",
+      "Menyerahkan kuesioner VPKRT27-BL dan VPKRT27-BLp yang baru untuk pengisian bulan berikutnya.",
+      "PPL menyalin isian dari kuesioner VPKRT27-BLp yang terisi ke kuesioner VPKRT27-BL.",
+      "PML melakukan pemeriksaan dokumen VPKRT27-BL dan VPKRT27-BLp serta memberikan kode komoditas."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-05-15",
+    "end": "2027-05-15",
+    "page": 1,
+    "kind": "BL",
+    "title": "Kunjungan Keempat BL",
+    "group": "Triwulan II",
+    "steps": [
+      "PPL memeriksa kebenaran dan kelengkapan isian kuesioner VPKRT27-BL dan VPKRT27-BLp.",
+      "Memastikan isian kuesioner VPKRT27-BL dan VPKRT27-BLp tidak ada yang terlewat dan menjelaskan kembali jika masih ada isian yang salah."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-05-17",
+    "end": "2027-05-30",
+    "page": 1,
+    "kind": "sampel",
+    "title": "Pemutakhiran Daftar Sampel Rumah Tangga",
+    "group": "Triwulan III · Minggu III-IV",
+    "steps": [],
+    "note": ""
+  },
+  {
+    "start": "2027-06-01",
+    "end": "2027-06-01",
+    "page": 2,
+    "kind": "BL",
+    "title": "Kunjungan Kelima BL",
+    "group": "Triwulan II",
+    "steps": [
+      "PPL mengambil dan memeriksa kuesioner VPKRT27-BL dan VPKRT27-BLp yang sudah terisi.",
+      "Menyerahkan kuesioner VPKRT27-BL dan VPKRT27-BLp yang baru untuk pengisian bulan berikutnya."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-06-04",
+    "end": "2027-06-04",
+    "page": 2,
+    "kind": "kecil",
+    "title": "Pertemuan tim kecil",
+    "group": "PML dan PPL",
+    "steps": [
+      "Pertemuan tim kecil adalah pertemuan PML dengan para PPL untuk briefing pelaksanaan dan dapat dilakukan secara fleksibel."
+    ],
+    "note": "Tidak perlu masuk timeline dashboard."
+  },
+  {
+    "start": "2027-06-06",
+    "end": "2027-06-06",
+    "page": 2,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu I · RT 1 dan 2",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-06-10",
+    "end": "2027-06-10",
+    "page": 2,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu I · RT 1 dan 2",
+    "steps": [
+      "Menanyakan kembali konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3.",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-06-13",
+    "end": "2027-06-13",
+    "page": 2,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu II · RT 3, 4, dan 5",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL meminta Tabel 1 Rekapitulasi pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-06-14",
+    "end": "2027-06-14",
+    "page": 2,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu I · RT 1 dan 2",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7.",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan) dan Blok VIII (pendapatan/Penerimaan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-06-15",
+    "end": "2027-06-16",
+    "page": 2,
+    "kind": "besar",
+    "title": "Pertemuan tim besar",
+    "group": "PJK SPKRT Kabupaten/Kota, PML, dan PPL",
+    "steps": [
+      "Pertemuan tim besar adalah pertemuan PJK SPKRT Kabupaten/Kota dengan PML dan PPL untuk briefing pelaksanaan serta evaluasi dan dapat dilakukan secara fleksibel."
+    ],
+    "note": "Tidak perlu masuk timeline dashboard."
+  },
+  {
+    "start": "2027-06-17",
+    "end": "2027-06-17",
+    "page": 2,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu II · RT 3, 4, dan 5",
+    "steps": [
+      "Menanyakan kembali konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3.",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-06-20",
+    "end": "2027-06-20",
+    "page": 2,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu III · RT 6, 7, dan 8",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL meminta Tabel 1 Rekapitulasi pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-06-21",
+    "end": "2027-06-21",
+    "page": 3,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu II · RT 3, 4, dan 5",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7.",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan) dan Blok VIII (pendapatan/Penerimaan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-06-24",
+    "end": "2027-06-24",
+    "page": 3,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu III · RT 6, 7, dan 8",
+    "steps": [
+      "Menanyakan kembali konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3.",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-06-27",
+    "end": "2027-06-27",
+    "page": 3,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu IV · RT 9 dan 10",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL meminta Tabel 1 Rekapitulasi pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-06-28",
+    "end": "2027-06-28",
+    "page": 3,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu III · RT 6, 7, dan 8",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7.",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan) dan Blok VIII (pendapatan/Penerimaan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "page": 3,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu IV · RT 9 dan 10",
+    "steps": [
+      "Menanyakan kembali konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3.",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": "Kunjungan kedua tidak dilakukan di hari Kamis agar tidak bersamaan dengan kunjungan VPKRT27-BL."
+  },
+  {
+    "start": "2027-07-01",
+    "end": "2027-07-01",
+    "page": 4,
+    "kind": "BL",
+    "title": "Kunjungan Pertama BL",
+    "group": "Triwulan III",
+    "steps": [
+      "PPL menerangkan hal-hal yang berhubungan dengan SPKRT 2027 (tujuan SPKRT 2027, kewajiban responden, dll).",
+      "PPL memberikan leaflet kepada rumah tangga.",
+      "Menyerahkan kuesioner VPKRT27-BL dan VPKRT27-BLp kepada rumah tangga terpilih serta menjelaskan cara pengisiannya."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-07-01",
+    "end": "2027-07-02",
+    "page": 4,
+    "warning": "Catatan PDF menyebut “triwulan kedua”, sedangkan kunjungan pertama BL pada tanggal 1 tercantum sebagai Triwulan III. Konfirmasikan kepada pengawas.",
+    "kind": "BL",
+    "title": "Kunjungan Keenam BL",
+    "group": "Triwulan II",
+    "steps": [
+      "PPL mengambil dan memeriksa kuesioner VPKRT27-BL dan VPKRT27-BLp yang sudah terisi.",
+      "Wawancara untuk Blok VI VPKRT27-S (Blok Pendapatan/Penerimaan).",
+      "Memberikan suvenir kepada rumah tangga terpilih."
+    ],
+    "note": "Kunjungan untuk mengambil dokumen yang terisi dapat dilakukan secara fleksibel di tanggal 1-2 karena tanggal 1 bersamaan dengan kunjungan pertama VPKRT27-BL triwulan kedua."
+  },
+  {
+    "start": "2027-07-05",
+    "end": "2027-07-05",
+    "page": 4,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu IV · RT 9 dan 10",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-07-15",
+    "end": "2027-07-15",
+    "page": 4,
+    "kind": "BL",
+    "title": "Kunjungan Kedua BL",
+    "group": "Triwulan III",
+    "steps": [
+      "PPL memeriksa kebenaran dan kelengkapan isian kuesioner VPKRT27-BL dan VPKRT27-BLp.",
+      "Memastikan isian kuesioner VPKRT27-BL dan VPKRT27-BLp tidak ada yang terlewat dan menjelaskan kembali jika masih ada isian yang salah.",
+      "PML mendampingi PPL dan melakukan pengawasan pendataan lapangan."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-08-01",
+    "end": "2027-08-01",
+    "page": 4,
+    "kind": "BL",
+    "title": "Kunjungan Ketiga BL",
+    "group": "Triwulan III",
+    "steps": [
+      "PPL mengambil dan memeriksa kuesioner VPKRT27-BL dan VPKRT27-BLp yang sudah terisi.",
+      "Menyerahkan kuesioner VPKRT27-BL dan VPKRT27-BLp yang baru untuk pengisian bulan berikutnya.",
+      "PPL menyalin isian dari kuesioner VPKRT27-BLp yang terisi ke kuesioner VPKRT27-BL.",
+      "PML melakukan pemeriksaan dokumen VPKRT27-BL dan VPKRT27-BLp serta memberikan kode komoditas."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-08-15",
+    "end": "2027-08-15",
+    "page": 4,
+    "kind": "BL",
+    "title": "Kunjungan Keempat BL",
+    "group": "Triwulan III",
+    "steps": [
+      "PPL memeriksa kebenaran dan kelengkapan isian kuesioner VPKRT27-BL dan VPKRT27-BLp.",
+      "Memastikan isian kuesioner VPKRT27-BL dan VPKRT27-BLp tidak ada yang terlewat dan menjelaskan kembali jika masih ada isian yang salah."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-08-16",
+    "end": "2027-08-29",
+    "page": 4,
+    "kind": "sampel",
+    "title": "Pemutakhiran Daftar Sampel Rumah Tangga",
+    "group": "Triwulan IV · Minggu III-IV",
+    "steps": [],
+    "note": ""
+  },
+  {
+    "start": "2027-09-01",
+    "end": "2027-09-01",
+    "page": 4,
+    "kind": "BL",
+    "title": "Kunjungan Kelima BL",
+    "group": "Triwulan III",
+    "steps": [
+      "PPL mengambil dan memeriksa kuesioner VPKRT27-BL dan VPKRT27-BLp yang sudah terisi.",
+      "Menyerahkan kuesioner VPKRT27-BL dan VPKRT27-BLp yang baru untuk pengisian bulan berikutnya."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-09-02",
+    "end": "2027-09-03",
+    "page": 4,
+    "kind": "kecil",
+    "title": "Pertemuan tim kecil",
+    "group": "PML dan PPL",
+    "steps": [
+      "Pertemuan tim kecil adalah pertemuan PML dengan para PPL untuk briefing pelaksanaan dan dapat dilakukan secara fleksibel."
+    ],
+    "note": "Tidak perlu masuk timeline dashboard."
+  },
+  {
+    "start": "2027-09-05",
+    "end": "2027-09-05",
+    "page": 4,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu I · RT 1 dan 2",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-09-09",
+    "end": "2027-09-09",
+    "page": 4,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu I · RT 1 dan 2",
+    "steps": [
+      "Menanyakan konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3 (Senin, Selasa, Rabu).",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-09-12",
+    "end": "2027-09-12",
+    "page": 4,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu II · RT 3, 4, dan 5",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-09-13",
+    "end": "2027-09-13",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu I · RT 1 dan 2",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-09-14",
+    "end": "2027-09-15",
+    "page": 5,
+    "kind": "besar",
+    "title": "Pertemuan tim besar",
+    "group": "PJK SPKRT Kabupaten/Kota, PML, dan PPL",
+    "steps": [
+      "Pertemuan tim besar adalah pertemuan PJK SPKRT Kabupaten/Kota dengan PML dan PPL untuk briefing pelaksanaan serta evaluasi dan dapat dilakukan secara fleksibel."
+    ],
+    "note": "Tidak perlu masuk timeline dashboard."
+  },
+  {
+    "start": "2027-09-16",
+    "end": "2027-09-16",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu II · RT 3, 4, dan 5",
+    "steps": [
+      "Menanyakan konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3 (Senin, Selasa, Rabu).",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-09-19",
+    "end": "2027-09-19",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu III · RT 6, 7, dan 8",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-09-20",
+    "end": "2027-09-20",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu II · RT 3, 4, dan 5",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-09-23",
+    "end": "2027-09-23",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu III · RT 6, 7, dan 8",
+    "steps": [
+      "Menanyakan konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3 (Senin, Selasa, Rabu).",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-09-26",
+    "end": "2027-09-26",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu IV · RT 9 dan 10",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-09-27",
+    "end": "2027-09-27",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu III · RT 6, 7, dan 8",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-09-30",
+    "end": "2027-09-30",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu IV · RT 9 dan 10",
+    "steps": [
+      "Menanyakan konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3 (Senin, Selasa, Rabu).",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-10-01",
+    "end": "2027-10-01",
+    "page": 4,
+    "kind": "BL",
+    "title": "Kunjungan Pertama BL",
+    "group": "Triwulan IV",
+    "steps": [
+      "PPL menerangkan hal-hal yang berhubungan dengan SPKRT 2027 (tujuan SPKRT 2027, kewajiban responden, dll).",
+      "PPL memberikan leaflet kepada rumah tangga.",
+      "Menyerahkan kuesioner VPKRT27-BL dan VPKRT27-BLp kepada rumah tangga terpilih serta menjelaskan cara pengisiannya."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-10-01",
+    "end": "2027-10-02",
+    "page": 4,
+    "warning": "Catatan PDF menyebut “triwulan kedua”, sedangkan kunjungan pertama BL pada tanggal 1 tercantum sebagai Triwulan IV. Konfirmasikan kepada pengawas.",
+    "kind": "BL",
+    "title": "Kunjungan Keenam BL",
+    "group": "Triwulan III",
+    "steps": [
+      "PPL mengambil dan memeriksa kuesioner VPKRT27-BL dan VPKRT27-BLp yang sudah terisi.",
+      "Wawancara untuk Blok VI VPKRT27-S (Blok Pendapatan/Penerimaan).",
+      "Memberikan suvenir kepada rumah tangga terpilih."
+    ],
+    "note": "Kunjungan untuk mengambil dokumen yang terisi dapat dilakukan secara fleksibel di tanggal 1-2 karena tanggal 1 bersamaan dengan kunjungan pertama VPKRT27-BL triwulan kedua."
+  },
+  {
+    "start": "2027-10-04",
+    "end": "2027-10-04",
+    "page": 4,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu IV · RT 9 dan 10",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-10-15",
+    "end": "2027-10-15",
+    "page": 4,
+    "kind": "BL",
+    "title": "Kunjungan Kedua BL",
+    "group": "Triwulan IV",
+    "steps": [
+      "PPL memeriksa kebenaran dan kelengkapan isian kuesioner VPKRT27-BL dan VPKRT27-BLp.",
+      "Memastikan isian kuesioner VPKRT27-BL dan VPKRT27-BLp tidak ada yang terlewat dan menjelaskan kembali jika masih ada isian yang salah.",
+      "PML mendampingi PPL dan melakukan pengawasan pendataan lapangan."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-11-01",
+    "end": "2027-11-01",
+    "page": 4,
+    "kind": "BL",
+    "title": "Kunjungan Ketiga BL",
+    "group": "Triwulan IV",
+    "steps": [
+      "PPL mengambil dan memeriksa kuesioner VPKRT27-BL dan VPKRT27-BLp yang sudah terisi.",
+      "Menyerahkan kuesioner VPKRT27-BL dan VPKRT27-BLp yang baru untuk pengisian bulan berikutnya.",
+      "PPL menyalin isian dari kuesioner VPKRT27-BLp yang terisi ke kuesioner VPKRT27-BL.",
+      "PML melakukan pemeriksaan dokumen VPKRT27-BL dan VPKRT27-BLp serta memberikan kode komoditas."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-11-15",
+    "end": "2027-11-15",
+    "page": 4,
+    "kind": "BL",
+    "title": "Kunjungan Keempat BL",
+    "group": "Triwulan IV",
+    "steps": [
+      "PPL memeriksa kebenaran dan kelengkapan isian kuesioner VPKRT27-BL dan VPKRT27-BLp.",
+      "Memastikan isian kuesioner VPKRT27-BL dan VPKRT27-BLp tidak ada yang terlewat dan menjelaskan kembali jika masih ada isian yang salah."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-12-01",
+    "end": "2027-12-01",
+    "page": 4,
+    "kind": "BL",
+    "title": "Kunjungan Kelima BL",
+    "group": "Triwulan IV",
+    "steps": [
+      "PPL mengambil dan memeriksa kuesioner VPKRT27-BL dan VPKRT27-BLp yang sudah terisi.",
+      "Menyerahkan kuesioner VPKRT27-BL dan VPKRT27-BLp yang baru untuk pengisian bulan berikutnya."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-12-02",
+    "end": "2027-12-03",
+    "page": 4,
+    "kind": "kecil",
+    "title": "Pertemuan tim kecil",
+    "group": "PML dan PPL",
+    "steps": [
+      "Pertemuan tim kecil adalah pertemuan PML dengan para PPL untuk briefing pelaksanaan dan dapat dilakukan secara fleksibel."
+    ],
+    "note": "Tidak perlu masuk timeline dashboard."
+  },
+  {
+    "start": "2027-12-05",
+    "end": "2027-12-05",
+    "page": 4,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu I · RT 1 dan 2",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-12-09",
+    "end": "2027-12-09",
+    "page": 4,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu I · RT 1 dan 2",
+    "steps": [
+      "Menanyakan konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3 (Senin, Selasa, Rabu).",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-12-12",
+    "end": "2027-12-12",
+    "page": 4,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu II · RT 3, 4, dan 5",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-12-13",
+    "end": "2027-12-13",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu I · RT 1 dan 2",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-12-14",
+    "end": "2027-12-15",
+    "page": 5,
+    "kind": "besar",
+    "title": "Pertemuan tim besar",
+    "group": "PJK SPKRT Kabupaten/Kota, PML, dan PPL",
+    "steps": [
+      "Pertemuan tim besar adalah pertemuan PJK SPKRT Kabupaten/Kota dengan PML dan PPL untuk briefing pelaksanaan serta evaluasi dan dapat dilakukan secara fleksibel."
+    ],
+    "note": "Tidak perlu masuk timeline dashboard."
+  },
+  {
+    "start": "2027-12-16",
+    "end": "2027-12-16",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu II · RT 3, 4, dan 5",
+    "steps": [
+      "Menanyakan konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3 (Senin, Selasa, Rabu).",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-12-19",
+    "end": "2027-12-19",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu III · RT 6, 7, dan 8",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-12-20",
+    "end": "2027-12-20",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu II · RT 3, 4, dan 5",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-12-23",
+    "end": "2027-12-23",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu III · RT 6, 7, dan 8",
+    "steps": [
+      "Menanyakan konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3 (Senin, Selasa, Rabu).",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-12-26",
+    "end": "2027-12-26",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Pertama HR",
+    "group": "Minggu IV · RT 9 dan 10",
+    "steps": [
+      "Sebelum melakukan kunjungan, PPL mengisi VPKRT27-S Blok I dan III. PPL juga meminta Tabel Rekapitulasi BL1 dan BL2, pengeluaran konsumsi dan nonkonsumsi selama 2 bulan kepada PML, kemudian memberi tanda cek (√) untuk komoditas yang ada isiannya pada Blok VI dan Blok VII kuesioner VPKRT27-S.",
+      "Menerangkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden dan menerangkan cara pengisiannya.",
+      "Menyerahkan kuesioner VPKRT27-HR dan VPKRT27-HRp ke responden untuk pengisian hari ke-1 s.d. hari ke-7.",
+      "Wawancara Blok IV dan Blok V kuesioner VPKRT27-S.",
+      "Mengisi VPKRT27-S Blok II berdasarkan isian Blok IV."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-12-27",
+    "end": "2027-12-27",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu III · RT 6, 7, dan 8",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2027-12-30",
+    "end": "2027-12-30",
+    "page": 5,
+    "kind": "HR",
+    "title": "Kunjungan Kedua HR",
+    "group": "Minggu IV · RT 9 dan 10",
+    "steps": [
+      "Menanyakan konsumsi bukan makanan yang tidak ada tanda cek (√) pada blok VI dan VII kuesioner VPKRT27-S ke rumah tangga terpilih.",
+      "Mengambil, memeriksa, dan melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-1 s.d. ke-3 (Senin, Selasa, Rabu).",
+      "Bilamana ada kesalahan pengisian kuesioner VPKRT27-HR dan VPKRT27-HRp, jelaskan kembali cara pengisian yang benar.",
+      "Menanyakan hal-hal yang dianggap perlu terkait dengan semua kuesioner VPKRT27-BL, VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3).",
+      "Memindahkan sekaligus merekap kuesioner VPKRT27-HR dan VPKRT27-HRp (hari ke-1 s.d. hari ke-3) ke kuesioner VPKRT27-LK, pekerjaan ini dilakukan di luar rumah tangga responden."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2028-01-01",
+    "end": "2028-01-01",
+    "page": 6,
+    "kind": "BL",
+    "title": "Kunjungan Keenam BL",
+    "group": "Triwulan IV",
+    "steps": [
+      "PPL mengambil dan memeriksa kuesioner VPKRT27-BL dan VPKRT27-BLp yang sudah terisi.",
+      "Wawancara untuk Blok VI VPKRT27-S (Blok Pendapatan/Penerimaan)."
+    ],
+    "note": ""
+  },
+  {
+    "start": "2028-01-03",
+    "end": "2028-01-03",
+    "page": 6,
+    "kind": "HR",
+    "title": "Kunjungan Ketiga HR",
+    "group": "Minggu IV · RT 9 dan 10",
+    "steps": [
+      "Mengambil, memeriksa, melengkapi kuesioner VPKRT27-HR dan VPKRT27-HRp untuk hari ke-4 s.d. hari ke-7 (Kamis - Minggu).",
+      "Melengkapi informasi lain yang masih dianggap perlu ditanyakan (contoh: ada komoditas yang terlewat, dll).",
+      "Melanjutkan wawancara kuesioner VPKRT27-S Blok VI dan VII (Pengeluaran Konsumsi Bukan Makanan serta Bukan Konsumsi) dan Blok VIII (Pendapatan).",
+      "Memberikan suvenir kepada rumah tangga terpilih."
+    ],
+    "note": ""
+  }
+]
