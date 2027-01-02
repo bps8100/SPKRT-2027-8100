@@ -1,0 +1,613 @@
+/* Pemeriksaan VPKRT-BL dan BLp */
+.blLayout {
+  display: grid;
+  grid-template-columns: minmax(270px, 0.4fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.blSide,
+.blMain,
+.blSelect,
+.blName {
+  min-width: 0;
+}
+.blMenu,
+.blBox {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.blMenu {
+  padding: 12px;
+}
+.blMenu h2 {
+  font-size: 17px;
+  letter-spacing: -0.45px;
+  padding: 7px 10px 15px;
+}
+.blChoices {
+  display: grid;
+  gap: 4px;
+}
+.blChoices button {
+  text-align: left;
+  justify-content: flex-start;
+  padding: 12px 10px;
+  gap: 12px;
+  min-height: 51px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  color: #495160;
+}
+.blChoices button svg:last-child {
+  width: 16px;
+  height: 16px;
+  margin-left: auto;
+}
+.blChoices button[aria-pressed='true'] {
+  color: #302309;
+  background: var(--sun);
+  font-weight: 800;
+}
+.blChoices button[aria-pressed='true'] svg {
+  color: var(--deep);
+}
+.blMobile {
+  display: none;
+}
+.blGuide {
+  display: flex;
+  gap: 9px;
+  padding: 18px 9px;
+  color: #59606c;
+  line-height: 1.66;
+  font-size: 13px;
+}
+.blGuide p {
+  margin-top: 6px;
+}
+.blGuide b {
+  font-weight: 750;
+  color: var(--ink);
+}
+.blGuide svg {
+  color: var(--deep);
+  margin-top: 1px;
+  width: 18px;
+  height: 18px;
+}
+.blTools {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  --field: 48px;
+}
+.blTools .primary {
+  height: var(--field);
+  gap: 7px;
+}
+#blPicked span {
+  display: grid;
+  place-items: center;
+  padding: 1px 6px;
+  min-width: 21px;
+  border-radius: 12px;
+  background: #ffdf90;
+  font-size: 12px;
+  font-weight: 800;
+}
+#blPicked[aria-expanded='true'] {
+  background: var(--ink);
+  color: white;
+}
+#blPicked[aria-expanded='true'] span {
+  color: var(--ink);
+}
+.blHeading,
+.blSummary,
+.blActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.blHeading {
+  margin: 21px 0 4px;
+}
+.blHeading small {
+  color: var(--sub);
+  font-size: 12px;
+  white-space: nowrap;
+}
+.blInfo,
+.blSummary,
+#blRent p,
+#blReview p {
+  font-size: 13px;
+  color: #565e69;
+  line-height: 1.6;
+}
+#blHome {
+  margin-top: 14px;
+  padding: 15px 18px 0;
+}
+.blStatus {
+  background: #f1f3f6;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-radius: 11px;
+  gap: 3px;
+  padding: 4px;
+}
+.blStatus button {
+  color: #515766;
+  font-size: 13px;
+  min-height: 38px;
+  border-radius: 8px;
+}
+.blStatus button[aria-pressed='true'] {
+  color: #221a08;
+  background: var(--gold);
+  font-weight: 780;
+  box-shadow: 0 1px 3px #0000000b;
+}
+#blRent p {
+  padding: 12px 0 10px;
+  border-bottom: 1px solid var(--border);
+}
+.blSummary {
+  margin: 9px 2px 5px;
+  font-weight: 650;
+}
+#blExpand,
+.blEmpty button,
+.blMain .calSource a {
+  font-size: 13px;
+  font-weight: 750;
+  color: var(--deep);
+  min-height: 37px;
+}
+#blResults {
+  display: grid;
+  gap: 12px;
+}
+.blGroup summary {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  cursor: pointer;
+  gap: 12px;
+  padding: 17px 19px;
+  border-radius: var(--radius);
+}
+.blGroup summary::-webkit-details-marker {
+  display: none;
+}
+.blGroup summary:focus-visible {
+  outline: 3px solid #db8b00;
+  outline-offset: 2px;
+}
+.blGroup summary strong {
+  font-size: 16px;
+  line-height: 1.35;
+  font-weight: 780;
+  letter-spacing: -0.35px;
+}
+.blGroup summary small {
+  display: block;
+  font-size: 12.5px;
+  margin-top: 4px;
+  color: var(--sub);
+}
+.blTotal {
+  margin-left: auto;
+  background: #f0f2f4;
+  font-weight: 750;
+  font-size: 12px;
+  padding: 3px 9px;
+  border-radius: 7px;
+}
+.blGroup[open] .blTotal {
+  background: var(--sun);
+  color: var(--deep);
+}
+.blGroup summary svg {
+  width: 17px;
+  color: #59606c;
+}
+.blGroup[open] summary svg {
+  transform: rotate(180deg);
+}
+.blNote {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #664913;
+  font-size: 12.75px;
+  line-height: 1.6;
+  background: #fff7e3;
+  border-radius: 9px;
+  padding: 11px 13px;
+  margin: 0 18px 12px;
+}
+.blNote svg {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+}
+.blRows {
+  padding: 0 18px;
+}
+.blRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(205px, 34%);
+  align-items: center;
+  gap: 9px 19px;
+  padding: 13px 0;
+}
+.blRows .blRow {
+  border-top: 1px solid #e9eaee;
+}
+.blName {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}
+.blName b {
+  font-size: 14px;
+  font-weight: 675;
+  overflow-wrap: anywhere;
+}
+#blCheck .codebtn {
+  margin: 0;
+  z-index: auto;
+  flex: none;
+  gap: 6px;
+  min-height: 36px;
+  padding: 2px 0;
+}
+#blCheck .codebtn .icon {
+  color: #737884;
+}
+#blCheck .code {
+  font-size: 13px;
+}
+.blSelect {
+  position: relative;
+}
+.blSelect > svg {
+  position: absolute;
+  pointer-events: none;
+  right: 12px;
+  top: calc(50% - 8px);
+  width: 16px;
+  height: 16px;
+}
+.blSelect select {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+  appearance: none;
+  border: 1px solid #d9dde4;
+  border-radius: 10px;
+  color: #353c47;
+  background: white;
+  padding: 9px 30px 9px 12px;
+  font-size: 13px;
+  min-height: 42px;
+  font-weight: 650;
+  text-overflow: ellipsis;
+}
+.blSelect option {
+  font-size: 14px;
+}
+.blSelect select:disabled {
+  cursor: default;
+  background: #f6f7fa;
+  color: var(--sub);
+}
+.blPickedLine {
+  scroll-margin-bottom: 82px;
+  grid-column: 1/-1;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #f0f8f3;
+  border-radius: 10px;
+  padding: 6px 8px 6px 13px;
+}
+.blPickedName {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12.5px;
+  color: #1c6040;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  flex: 1;
+  min-width: 0;
+}
+.blPickedName svg {
+  width: 16px;
+  height: 16px;
+  stroke-width: 2.5px;
+}
+.blPickedLine .code {
+  background: white;
+}
+.blRemove,
+#blClose {
+  width: 35px;
+  height: 35px;
+  flex: none;
+  color: #505b60;
+  border-radius: 9px;
+}
+.blRemove svg {
+  width: 16px;
+}
+#blReview .blBox {
+  margin-top: 14px;
+  padding: 14px 19px 18px;
+}
+#blReview .blHeading {
+  margin: 0;
+}
+#blReview h3 {
+  font-size: 17px;
+  letter-spacing: -0.4px;
+}
+#blReview p {
+  margin: 5px 0;
+}
+.blReviewList {
+  margin: 13px 0 16px;
+  max-height: min(50vh, 480px);
+  overflow-y: auto;
+  padding-right: 4px;
+  scrollbar-width: thin;
+}
+.blReviewList > div + div {
+  margin-top: 10px;
+}
+.blReviewList > div > b {
+  font-size: 13px;
+  display: block;
+  margin: 0 0 5px;
+}
+#blReset {
+  font-size: 13px;
+  color: #78502a;
+  min-height: 40px;
+}
+#blReset svg {
+  width: 16px;
+}
+.blEmpty {
+  text-align: center;
+  padding: 24px;
+  color: var(--sub);
+}
+.blEmpty button {
+  display: block;
+  margin: 6px auto 0;
+}
+@media (hover: hover) {
+  .blChoices button:not([aria-pressed='true']):hover,
+  .blStatus button:not([aria-pressed='true']):hover {
+    background: #f7f7fa;
+    color: var(--ink);
+  }
+  .blGroup summary:hover strong {
+    color: var(--deep);
+  }
+  .blRemove:hover,
+  #blClose:hover {
+    background: #e0e9e4;
+  }
+  .blSelect select:not(:disabled):hover {
+    border-color: #daa326;
+  }
+}
+@media (max-width: 1080px) {
+  .blLayout {
+    gap: 16px;
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+  .blRow {
+    grid-template-columns: minmax(0, 1fr) minmax(168px, 35%);
+    column-gap: 12px;
+  }
+  .blChoices button {
+    font-size: 13px;
+    gap: 9px;
+  }
+}
+@media (max-width: 890px) {
+  .blLayout {
+    display: block;
+  }
+  .blChoices,
+  .blGuide {
+    display: none;
+  }
+  .blMenu {
+    padding: 0;
+    box-shadow: none;
+    border: 0;
+    background: transparent;
+    margin-bottom: 10px;
+  }
+  .blMenu h2 {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0;
+    padding: 0 0 6px;
+  }
+  .blMobile {
+    display: block;
+  }
+  .blMobile select {
+    font-size: 15px;
+    font-weight: 750;
+    min-height: 46px;
+  }
+  .blMobile > svg {
+    color: var(--deep);
+  }
+  .blTools {
+    gap: 9px;
+    --field: 44px;
+  }
+  #blPicked {
+    padding-inline: 13px;
+  }
+  .blHeading {
+    margin-top: 16px;
+  }
+}
+@media (max-width: 740px) {
+  .blPickedLine {
+    scroll-margin-bottom: calc(140px + var(--safe));
+  }
+}
+@media (max-width: 620px) {
+  .blHeading h2 {
+    font-size: 17px;
+    letter-spacing: -0.4px;
+  }
+  .blHeading small {
+    font-size: 11px;
+  }
+  .blInfo,
+  .blSummary,
+  #blRent p,
+  #blReview p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  #blHome {
+    padding: 11px 12px 0;
+    margin-top: 10px;
+  }
+  .blTools .search {
+    padding-inline: 10px;
+    gap: 6px;
+  }
+  .blTools .search input::placeholder {
+    font-size: 12px;
+  }
+  .blTools .search > svg {
+    width: 17px;
+  }
+  #blPicked {
+    font-size: 12px;
+    padding-inline: 11px;
+    gap: 6px;
+  }
+  #blPicked > svg {
+    display: none;
+  }
+  #blPicked span {
+    font-size: 11px;
+  }
+  .blStatus {
+    grid-template-columns: 1.22fr 1.35fr 0.77fr 0.91fr;
+    gap: 2px;
+    padding: 3px;
+  }
+  .blStatus button {
+    font-size: clamp(10.25px, 2.93vw, 12px);
+    min-height: 38px;
+    line-height: 1.25;
+  }
+  .blRow {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 10px 0 12px;
+    gap: 6px;
+  }
+  .blName b {
+    font-size: 13px;
+  }
+  #blCheck .codebtn {
+    gap: 4px;
+  }
+  #blCheck .code {
+    font-size: 12px;
+  }
+  .blSelect select {
+    padding-block: 8px;
+  }
+  .blRows {
+    padding: 0 13px;
+  }
+  #blExpand {
+    font-size: 12px;
+  }
+  .blGroup summary {
+    padding: 14px 13px;
+    gap: 8px;
+  }
+  .blGroup summary strong {
+    font-size: 15px;
+  }
+  .blGroup summary small {
+    font-size: 12px;
+  }
+  .blTotal {
+    font-size: 11px;
+    padding: 3px 7px;
+  }
+  .blNote {
+    font-size: 12px;
+    margin: 0 12px 9px;
+    padding: 9px;
+    gap: 6px;
+  }
+  #blRent p {
+    font-size: 11.75px;
+    padding: 10px 0 8px;
+  }
+  .blPickedLine {
+    flex-wrap: wrap;
+    padding: 6px 5px 6px 10px;
+    gap: 2px 9px;
+  }
+  .blPickedName {
+    flex-basis: 100%;
+    font-size: 12px;
+    padding: 4px 0;
+  }
+  .blRemove {
+    margin-left: auto;
+  }
+  #blReview .blBox {
+    padding: 12px;
+  }
+  #blReview h3 {
+    font-size: 15px;
+  }
+  #blResults {
+    gap: 10px;
+  }
+  .blSummary {
+    margin: 6px 0 3px;
+  }
+}
+@media (max-width: 355px) {
+  .blStatus {
+    grid-template-columns: 1fr 1fr;
+  }
+  .blMobile select {
+    font-size: 13px;
+  }
+  .blHeading small {
+    white-space: normal;
+    text-align: right;
+  }
+  .blHeading h2 {
+    font-size: 15px;
+  }
+}
